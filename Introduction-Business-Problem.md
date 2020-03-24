@@ -1,6 +1,12 @@
+Nowadays people are looking for Jobs at companies located in cities with a good balance of personal/work life.
+A Household head who works and lives in a neighborhood "NX" of the city “X” is looking for a job in a city “Y” he would like to live in.
+He/she is trying to find out what place will choose to live and the cost-benefit of moving.
+The idea is to create a model that can facilitate and automate this task.
+The person can choose 5 characteristics of the venues he would like to have access in the neighborhood of the new city “Y”. 
+Then check how affordable will be to live there with the salary he/she expects to earn in the new city.
 
-A data scientist who lives in a neighborhood "NX" of the city “X” has received a job offer to work in a city “Y”.
-He is trying to find out what place he will choose to live and the cost-benefit of moving.
-The idea is that the person can choose 5 characteristics of the venues/places he would like the neighborhood in the new city “Y” has available and the ranking of each one then he can compare it with his current location.
-Also, it will be evaluated if the offered salary will be affordable to live in the city “Y”
+The **audience** expected are many professionals who can use this model to find out where to live in a new city. 
+This model will be an interesting tool for realtors looking for places to live for their customers.
+
+
 
