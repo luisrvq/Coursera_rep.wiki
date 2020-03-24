@@ -5,5 +5,5 @@ The model will look for the ranking of the 5 characteristics chosen of each Post
 As shown in the table below the neighborhood with the maximum Total will be the best. 
 Using the cost of living in a city “Y” will be determined whether the salary expected is enough for living in the neighborhood "NY".
 
-
+![image](https://user-images.githubusercontent.com/61399001/77486099-3289b980-6e05-11ea-8f52-bb8ae436dec5.png)
 
